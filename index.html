@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Bebi ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    background: #EDE1D1;
+
+    color: #68564A;
+
+    font-family: 'DM Sans', sans-serif;
+
+    text-align: center;
+
+    padding: 25px;
+
+}
+
+h1, h2 {
+
+    font-family: 'Dancing Script', cursive;
+
+}
+
+.card {
+
+    background: #FAF6F0;
+
+    border: 1px solid #D6BFA8;
+
+    border-radius: 20px;
+
+    padding: 30px 22px;
+
+    max-width: 500px;
+
+    margin: 25px auto;
+
+    box-shadow: 0 5px 15px rgba(104, 86, 74, 0.08);
+
+}
+
+h1 {
+
+    font-size: 3rem;
+
+    margin-bottom: 12px;
+
+}
+
+h2 {
+
+    font-size: 2.3rem;
+
+    margin-bottom: 15px;
+
+}
+
+p {
+
+    line-height: 1.8;
+
+    font-size: 15px;
+
+}
+
+button {
+
+    background: #C58D98;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 30px;
+
+    padding: 12px 25px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    transform: scale(1.05);
+
+    background: #B77B88;
+
+}
+
+input {
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    border: 1px solid #D6BFA8;
+
+    background: white;
+
+    width: 100%;
+
+    max-width: 250px;
+
+    text-align: center;
+
+    margin-top: 15px;
+
+    outline: none;
+
+}
+
+.hidden {
+
+    display: none;
+
+}
+
+.heart {
+
+    color: #C58D98;
+
+    font-size: 25px;
+
+    margin: 15px 0;
+
+}
+
+.letter {
+
+    text-align: left;
+
+    white-space: pre-line;
+
+}
+
+footer {
+
+    margin: 30px 0;
+
+    font-size: 13px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+
+<div id="passwordScreen" class="card">
+
+    <h1>for my one and only wifey</h1>
+
+    <p>for my bebi</p>
+
+    <p>you need the password to see it hehe</p>
+
+    <input type="password" id="passwordInput" placeholder="enter password">
+
+    <br>
+
+    <button onclick="checkPassword()"> ♡</button>
+
+    <p id="error" style="color:#B77B88; margin-top:10px;"></p>
+
+</div>
+
+<!-- MAIN WEBSITE -->
+
+<div id="mainContent" class="hidden">
+
+    <div class="card">
+
+        <h1>happy 10 monthsary, baby ♡</h1>
+
+        <p>
+
+            ten months with you, and my love didn’t change one bit.
+
+            
+
+        </p>
+
+        <div class="heart">♡ ♡ ♡</div>
+
+        <p>
+
+            i made this to express my love for you,
+
+            so that you will realize how much love I have for you
+
+        </p>
+
+    </div>
+
+    <!-- LETTER -->
+
+    <div class="card">
+
+        <h2>a letter for you</h2>
+
+        <button onclick="toggleLetter()">read my letter ♡</button>
+
+        <div id="letter" class="hidden letter" style="margin-top:25px;">
+
+            <p>
+
+dear bebi,
+
+happy 10th monthsary to us. You don’t have an idea how much I love seeing your face light up when I make a joke, when I make you happy by making you something, and when you hug me so softly.
+
+thank you for staying, being with you almost a year makes me happy. I am blessed to have a wonderful girlfriend like you. You were always there when I’m struggling, and I’m sorry if I don’t do the same. But I promise, i’ll change that trait of mine.
+
+i love how loving you are to me, I appreciate each effort you have done for me. I love how gorgeous you look while you’re writing,I just love everything about you, bebi
+
+i hope we keep growing together, making memories, laughing at random things, and choosing each other every day. no matter what happens, i'll always be grateful that i met you.
+
+i love you so much, baby. happy 10 months. here's to more months, more memories, and more love with you.
+
+always yours, bebi ♡
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- SURPRISE -->
+
+    <div class="card">
+
+        <h2>one laasstt thiingg</h2>
+
+        <p>i have a surprise for you</p>
+
+        <button onclick="showSurprise()">press me ♡</button>
+
+        <div id="surprise" class="hidden" style="margin-top:20px;">
+
+            <h2>i love you ♡</h2>
+
+            <p>
+
+                if i could choose someone to love over
+
+                and over again, i'd still choose you.
+
+                every single time.
+
+            </p>
+
+            <div class="heart">♡</div>
+
+            <p>happy 10 months, my love.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    made with all my heart, just for you my pretty girl
+
+</footer>
+
+<script>
+
+// CHANGE THIS TO YOUR PASSWORD
+
+const secretPassword = "costaissogorgeous";
+
+function checkPassword() {
+
+    const input = document.getElementById("passwordInput").value;
+
+    if (input === secretPassword) {
+
+        document.getElementById("passwordScreen").classList.add("hidden");
+
+        document.getElementById("mainContent").classList.remove("hidden");
+
+    } else {
+
+        document.getElementById("error").innerText =
+
+            "wrong password baby, try again ♡";
+
+    }
+
+}
+
+function toggleLetter() {
+
+    const letter = document.getElementById("letter");
+
+    letter.classList.toggle("hidden");
+
+}
+
+function showSurprise() {
+
+    document.getElementById("surprise").classList.remove("hidden");
+
+}
+
+</script>
