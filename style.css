@@ -1,0 +1,121 @@
+/* ===== GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EDE1D1;
+    color: #68564A;
+    font-family: 'DM Sans', sans-serif;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+    font-family: 'Dancing Script', cursive;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background-color: #FAF6F0;
+    border: 1px solid #D6BFA8;
+    border-radius: 20px;
+    padding: 30px 22px;
+    max-width: 500px;
+    margin: 25px auto;
+    box-shadow: 0 5px 15px rgba(104, 86, 74, 0.08);
+}
+
+/* ===== TEXT ===== */
+p {
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    background-color: #C58D98;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #B77B88;
+}
+
+/* ===== INPUT ===== */
+input {
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid #D6BFA8;
+    background-color: white;
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+    margin-top: 15px;
+    outline: none;
+}
+
+/* ===== HIDDEN ELEMENTS ===== */
+.hidden {
+    display: none;
+}
+
+/* ===== HEARTS ===== */
+.heart {
+    color: #C58D98;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+/* ===== LETTER ===== */
+.letter {
+    text-align: left;
+    white-space: pre-line;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin: 30px 0;
+    font-size: 13px;
+}
+
+/* ===== MOBILE FRIENDLY ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+}
+
